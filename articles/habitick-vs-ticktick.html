@@ -4,9 +4,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HabiTick vs TickTick | The Subscription-Free TickTick Alternative</title>
+  <title>HabiTick vs TickTick | No-Subscription Alternative</title>
   <meta name="description"
-    content="Compare HabiTick vs TickTick. Discover why HabiTick is the best minimalist, subscription-free TickTick alternative featuring smart streaks, streak shields, and 99p/mo or £12.99 lifetime access." />
+    content="Compare HabiTick vs TickTick. See why HabiTick is a minimalist, subscription-free TickTick alternative with smart streaks, shields, and £12.99 lifetime." />
   <link rel="canonical" href="https://habitick.app/articles/habitick-vs-ticktick" />
   <meta name="keywords"
     content="ticktick alternative, habitick vs ticktick, habit tracker app, minimalist habit tracker, subscription-free task app, streak shields" />
@@ -23,7 +23,7 @@
   <meta property="og:url" content="https://habitick.app/articles/habitick-vs-ticktick" />
   <meta property="og:title" content="HabiTick vs TickTick | The Subscription-Free TickTick Alternative" />
   <meta property="og:description"
-    content="Compare HabiTick vs TickTick. Discover why HabiTick is the best minimalist, subscription-free TickTick alternative featuring smart streaks, streak shields, and 99p/mo or £12.99 lifetime access." />
+    content="Compare HabiTick vs TickTick. See why HabiTick is a minimalist, subscription-free TickTick alternative with smart streaks, shields, and £12.99 lifetime." />
   <meta property="og:image" content="https://habitick.app/habitick-og-social.png" />
   <meta property="og:image:secure_url" content="https://habitick.app/habitick-og-social.png" />
   <meta property="og:image:type" content="image/png" />
@@ -40,7 +40,7 @@
   <meta name="twitter:url" content="https://habitick.app/articles/habitick-vs-ticktick" />
   <meta name="twitter:title" content="HabiTick vs TickTick | The Subscription-Free TickTick Alternative" />
   <meta name="twitter:description"
-    content="Compare HabiTick vs TickTick. Discover why HabiTick is the best minimalist, subscription-free TickTick alternative featuring smart streaks, streak shields, and 99p/mo or £12.99 lifetime access." />
+    content="Compare HabiTick vs TickTick. See why HabiTick is a minimalist, subscription-free TickTick alternative with smart streaks, shields, and £12.99 lifetime." />
   <meta name="twitter:image" content="https://habitick.app/habitick-og-social.png" />
   <meta name="twitter:image:alt" content="HabiTick vs TickTick Comparison" />
 
@@ -788,6 +788,46 @@
         padding: 24px 16px;
       }
     }
+  
+    .related-guides {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+    .related-guides h2 {
+      font-size: 1.25rem;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+    .related-guides-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .related-guide-card {
+      display: block;
+      padding: 18px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      text-decoration: none;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .related-guide-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .related-guide-card h3 {
+      font-size: 1rem;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+    .related-guide-card p {
+      font-size: 0.875rem;
+      line-height: 1.5;
+      margin: 0;
+      color: var(--text-2);
+    }
   </style>
   <!-- Vercel Web Analytics -->
   <script>
@@ -950,6 +990,25 @@
       </details>
     </div>
   </section>
+
+
+    <section class="related-guides" aria-label="Related Guides" style="max-width: 900px; margin: 0 auto 48px; padding: 32px 24px 0;">
+      <h2>Related Guides</h2>
+      <div class="related-guides-grid">
+        <a href="/articles/why-most-habit-apps-fail" class="related-guide-card">
+          <h3>Why Most Habit Apps Fail</h3>
+          <p>The design flaws behind streak anxiety and how HabiTick avoids them.</p>
+        </a>
+        <a href="/articles/50-habit-ideas-to-build-a-better-life" class="related-guide-card">
+          <h3>50 Habit Ideas to Build a Better Life</h3>
+          <p>Practical daily habits across health, focus, mindfulness, and finance.</p>
+        </a>
+        <a href="/articles/how-to-install-habitick-on-ios" class="related-guide-card">
+          <h3>How to Install HabiTick on iOS</h3>
+          <p>Get HabiTick on iPhone or iPad via Safari with no App Store needed.</p>
+        </a>
+      </div>
+    </section>
 
   <!-- Footer -->
   <footer>

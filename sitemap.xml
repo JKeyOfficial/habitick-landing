@@ -5,7 +5,7 @@
   <!-- Landing page — primary indexable page -->
   <url>
     <loc>https://habitick.app/</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,7 +17,7 @@
   <!-- Article: 50 Habit Ideas to Build a Better Life -->
   <url>
     <loc>https://habitick.app/articles/50-habit-ideas-to-build-a-better-life</loc>
-    <lastmod>2026-08-19</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -25,7 +25,7 @@
   <!-- HabiTick vs TickTick Comparison -->
   <url>
     <loc>https://habitick.app/articles/habitick-vs-ticktick</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -33,7 +33,7 @@
   <!-- Articles Hub Page -->
   <url>
     <loc>https://habitick.app/articles</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -41,7 +41,7 @@
   <!-- Article: Why Most Habit Apps Fail -->
   <url>
     <loc>https://habitick.app/articles/why-most-habit-apps-fail</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -49,7 +49,7 @@
   <!-- Article: Why Habit Trackers Fail for ADHD -->
   <url>
     <loc>https://habitick.app/articles/why-habit-trackers-fail-adhd</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -57,7 +57,7 @@
   <!-- Article: How to Install HabiTick on iOS -->
   <url>
     <loc>https://habitick.app/articles/how-to-install-habitick-on-ios</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -65,7 +65,7 @@
   <!-- About & Founder Page -->
   <url>
     <loc>https://habitick.app/about</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -73,7 +73,7 @@
   <!-- Privacy Policy -->
   <url>
     <loc>https://habitick.app/privacy</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -81,7 +81,7 @@
   <!-- Terms of Service -->
   <url>
     <loc>https://habitick.app/terms</loc>
-    <lastmod>2026-08-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
