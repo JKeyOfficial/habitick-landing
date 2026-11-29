@@ -20,6 +20,11 @@
       "source": "/how-to-install-habitick-on-ios",
       "destination": "/articles/how-to-install-habitick-on-ios",
       "permanent": true
+    },
+    {
+      "source": "/discord",
+      "destination": "https://discord.gg/4gHGQdTbRN",
+      "permanent": false
     }
   ],
   "headers": [
