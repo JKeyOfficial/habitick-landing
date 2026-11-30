@@ -822,66 +822,72 @@
 
   <script>
     // ── Live Habit Counter ──────────────────────────────────────────────────
-    (function () {
-      var BASELINE = 1156;
-      var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    (() => {
+      const BASELINE = 1156;
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let lastCount = BASELINE;
 
-      function getDigits(n) {
-        return String(Math.max(n, 0)).split('');
-      }
+      const getDigits = (n) => String(Math.max(n, 0)).split('');
 
-      function renderDigits(digits) {
-        var el = document.getElementById('habitCounter');
+      const renderDigits = (el, digits) => {
+        const frag = document.createDocumentFragment();
+        for (const d of digits) {
+          const span = document.createElement('span');
+          span.className = 'counter-digit';
+          span.dataset.digit = d;
+          span.textContent = d;
+          frag.appendChild(span);
+        }
+        const plus = document.createElement('span');
+        plus.className = 'counter-plus';
+        plus.textContent = '+';
+        frag.appendChild(plus);
+        el.replaceChildren(frag);
+      };
+
+      const animateToCount = (newCount) => {
+        const el = document.getElementById('habitCounter');
         if (!el) return;
-        var html = digits.map(function (d) {
-          return '<span class="counter-digit" data-digit="' + d + '">' + d + '<\/span>';
-        }).join('') + '<span class="counter-plus">+<\/span>';
-        el.innerHTML = html;
-      }
-
-      function animateToCount(newCount) {
-        var el = document.getElementById('habitCounter');
-        if (!el) return;
-        var tiles = el.querySelectorAll('.counter-digit');
-        var newDigits = getDigits(newCount);
-        if (tiles.length !== newDigits.length) { renderDigits(newDigits); return; }
-        newDigits.forEach(function (d, i) {
-          var tile = tiles[i];
-          if (tile.dataset.digit !== d) {
-            tile.dataset.digit = d;
-            if (!reducedMotion) {
-              tile.classList.remove('flip');
-              void tile.offsetWidth;
-              tile.classList.add('flip');
-              setTimeout(function () { tile.textContent = d; }, 175);
-              tile.addEventListener('animationend', function () { tile.classList.remove('flip'); }, { once: true });
-            } else {
-              tile.textContent = d;
-            }
+        const tiles = el.querySelectorAll('.counter-digit');
+        const newDigits = getDigits(newCount);
+        if (tiles.length !== newDigits.length) {
+          renderDigits(el, newDigits);
+          return;
+        }
+        newDigits.forEach((d, i) => {
+          const tile = tiles[i];
+          if (tile.dataset.digit === d) return;
+          tile.dataset.digit = d;
+          if (reducedMotion) {
+            tile.textContent = d;
+            return;
           }
+          tile.classList.remove('flip');
+          void tile.offsetWidth;
+          tile.classList.add('flip');
+          setTimeout(() => { tile.textContent = d; }, 175);
+          tile.addEventListener('animationend', () => tile.classList.remove('flip'), { once: true });
         });
-      }
+      };
 
-      function fetchCount() {
-        fetch('/api/stats', { cache: 'no-store' })
-          .then(function (r) { return r.ok ? r.json() : null; })
-          .then(function (data) {
-            if (!data || typeof data.count !== 'number') return;
-            if (data.count > lastCount) { lastCount = data.count; animateToCount(data.count); }
-          })
-          .catch(function () {});
-      }
+      const fetchCount = async () => {
+        try {
+          const res = await fetch('/api/stats');
+          if (!res.ok) return;
+          const data = await res.json();
+          if (typeof data?.count === 'number' && data.count > lastCount) {
+            lastCount = data.count;
+            animateToCount(data.count);
+          }
+        } catch {
+          // Baseline remains visible on network errors
+        }
+      };
 
-      var lastCount = BASELINE;
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', fetchCount);
-      } else {
-        fetchCount();
-      }
-
-      // Re-fetch every 2 minutes while tab is open
-      setInterval(fetchCount, 120000);
+      fetchCount();
+      setInterval(() => {
+        if (document.visibilityState === 'visible') fetchCount();
+      }, 120000);
     })();
   </script>
 </body>
