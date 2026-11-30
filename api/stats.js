@@ -32,22 +32,23 @@ export default async function handler(req) {
   }
 
   try {
-    const baseUrl = SUPABASE_URL.replace(/\/+$/, '');
-    const res = await fetch(`${baseUrl}/rest/v1/habit_completions?select=*`, {
-      method: 'HEAD',
+    const baseUrl = SUPABASE_URL.trim().replace(/\/+$/, '');
+    const key = SUPABASE_SERVICE_KEY.trim();
+    const res = await fetch(`${baseUrl}/rest/v1/habit_completions?select=*&limit=1`, {
+      method: 'GET',
       headers: {
-        apikey: SUPABASE_SERVICE_KEY,
-        Authorization: `Bearer ${SUPABASE_SERVICE_KEY}`,
+        apikey: key,
+        Authorization: `Bearer ${key}`,
         Prefer: 'count=exact',
       },
       signal: AbortSignal.timeout(4000),
     });
 
-    if (!res.ok) throw new Error(`Supabase ${res.status}`);
+    if (!res.ok) throw new Error(`status-${res.status}`);
 
     const contentRange = res.headers.get('content-range') || '';
     const total = Number.parseInt(contentRange.split('/')[1], 10);
-    if (Number.isNaN(total)) throw new Error('Missing content-range');
+    if (Number.isNaN(total)) throw new Error('no-content-range');
 
     const count = Math.max(total, BASELINE);
     return new Response(JSON.stringify({ count }), {
@@ -58,10 +59,16 @@ export default async function handler(req) {
         'X-Stats-Source': 'supabase',
       },
     });
-  } catch {
+  } catch (err) {
+    const reason = err instanceof Error ? err.message.slice(0, 40) : 'unknown';
     return new Response(JSON.stringify({ count: BASELINE }), {
       status: 200,
-      headers: { ...BASE_HEADERS, 'Cache-Control': 'no-store', 'X-Stats-Source': 'fallback' },
+      headers: {
+        ...BASE_HEADERS,
+        'Cache-Control': 'no-store',
+        'X-Stats-Source': 'fallback',
+        'X-Stats-Error': reason,
+      },
     });
   }
 }
