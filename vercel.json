@@ -1,5 +1,8 @@
 {
   "cleanUrls": true,
+  "functions": {
+    "api/stats.js": { "runtime": "edge" }
+  },
   "redirects": [
     {
       "source": "/why-most-habit-apps-fail",

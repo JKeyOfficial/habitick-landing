@@ -271,7 +271,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="/css/landing.css" />
+  <link rel="stylesheet" href="css/landing.css" />
   <!-- Vercel Web Analytics -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
@@ -329,15 +329,15 @@
         <div class="hero-trust">
           <div class="hero-trust-badges">
             <div class="hero-trust-badge">
-              <div class="hero-trust-badge-icon">⚡</div>
+              <div class="hero-trust-badge-icon"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
               Habit & Task tracking
             </div>
             <div class="hero-trust-badge">
-              <div class="hero-trust-badge-icon">🔒</div>
+              <div class="hero-trust-badge-icon"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
               Privacy First
             </div>
             <div class="hero-trust-badge">
-              <div class="hero-trust-badge-icon">🛡</div>
+              <div class="hero-trust-badge-icon"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
               Streak Protection
             </div>
           </div>
@@ -372,6 +372,17 @@
     </div>
   </div>
 
+  <!-- Habit Completion Counter -->
+  <div class="habit-counter-section reveal">
+    <div class="habit-counter-label">
+      <span class="habit-counter-pulse" aria-hidden="true"></span>
+      habits completed to date
+    </div>
+    <div class="habit-counter" id="habitCounter" aria-live="polite" aria-label="Habit completion count">
+      <span class="counter-digit" data-digit="1">1</span><span class="counter-digit" data-digit="1">1</span><span class="counter-digit" data-digit="5">5</span><span class="counter-digit" data-digit="6">6</span><span class="counter-plus">+</span>
+    </div>
+  </div>
+
   <!-- Features -->
   <section id="features">
     <div style="text-align:center; max-width:1100px; margin:0 auto;">
@@ -381,37 +392,37 @@
         without the bloat.</p>
       <div class="features-grid reveal">
         <div class="feature-card">
-          <div class="feature-icon">🔥</div>
+          <div class="feature-icon icon-orange"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></div>
           <div class="feature-title">Smart Streaks</div>
           <div class="feature-desc">Rest days count toward your streak. Weekly habits don't penalise daily gaps. Your
             streak reflects your real consistency, not your perfectionism.</div>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">📊</div>
+          <div class="feature-icon icon-green"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" opacity="0.28"></circle><path d="M12 3a9 9 0 1 1-9 9"></path></svg></div>
           <div class="feature-title">Completion Rate</div>
           <div class="feature-desc">Track the percentage of scheduled habit-days you actually completed. A true measure
             of progress, separate from your streak.</div>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">🏖️</div>
+          <div class="feature-icon icon-amber"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect></svg></div>
           <div class="feature-title">Holiday Mode</div>
           <div class="feature-desc">Going on holiday? Freeze your streak. Come back refreshed without losing months of
             progress. Life happens — we get it.</div>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">📓</div>
+          <div class="feature-icon icon-purple"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></div>
           <div class="feature-title">Daily Journal</div>
           <div class="feature-desc">Write how you're feeling each day. Track your mood, reflect on what went well. Flip
             back through every entry, anytime.</div>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">✅</div>
+          <div class="feature-icon icon-teal"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></div>
           <div class="feature-title">To-Do List</div>
           <div class="feature-desc">Simple task management with priority levels built right into your daily view. High,
             medium, low — no complex project management needed.</div>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">🛡️</div>
+          <div class="feature-icon icon-blue"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
           <div class="feature-title">Streak Shields</div>
           <div class="feature-desc">Forgot to complete a habit? No worries. By regularly completing habits and tasks,
             you
@@ -433,7 +444,7 @@
       </div>
       <div class="diff-cards">
         <div class="diff-card">
-          <div class="diff-card-icon">🧠</div>
+          <div class="diff-card-icon icon-purple"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
           <div>
             <div class="diff-card-title">Psychologically sound</div>
             <div class="diff-card-desc">Shame doesn't build habits — consistency does. We separate your streak from your
@@ -441,7 +452,7 @@
           </div>
         </div>
         <div class="diff-card">
-          <div class="diff-card-icon">💸</div>
+          <div class="diff-card-icon icon-green"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg></div>
           <div>
             <div class="diff-card-title">Radically affordable</div>
             <div class="diff-card-desc">Less than your morning coffee — 99p/mo or £12.99 lifetime. Fraction of the price
@@ -450,7 +461,7 @@
           </div>
         </div>
         <div class="diff-card">
-          <div class="diff-card-icon">⚡</div>
+          <div class="diff-card-icon icon-blue"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
           <div>
             <div class="diff-card-title">Fast and focused</div>
             <div class="diff-card-desc">No calendar sync, no ads, no enterprise tiers. Open the app, log your habits,
@@ -806,6 +817,72 @@
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
     }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+
+  <script>
+    // ── Live Habit Counter ──────────────────────────────────────────────────
+    (function () {
+      var BASELINE = 1156;
+      var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function getDigits(n) {
+        return String(Math.max(n, 0)).split('');
+      }
+
+      function renderDigits(digits) {
+        var el = document.getElementById('habitCounter');
+        if (!el) return;
+        var html = digits.map(function (d) {
+          return '<span class="counter-digit" data-digit="' + d + '">' + d + '<\/span>';
+        }).join('') + '<span class="counter-plus">+<\/span>';
+        el.innerHTML = html;
+      }
+
+      function animateToCount(newCount) {
+        var el = document.getElementById('habitCounter');
+        if (!el) return;
+        var tiles = el.querySelectorAll('.counter-digit');
+        var newDigits = getDigits(newCount);
+        if (tiles.length !== newDigits.length) { renderDigits(newDigits); return; }
+        newDigits.forEach(function (d, i) {
+          var tile = tiles[i];
+          if (tile.dataset.digit !== d) {
+            tile.dataset.digit = d;
+            if (!reducedMotion) {
+              tile.classList.remove('flip');
+              void tile.offsetWidth;
+              tile.classList.add('flip');
+              setTimeout(function () { tile.textContent = d; }, 175);
+              tile.addEventListener('animationend', function () { tile.classList.remove('flip'); }, { once: true });
+            } else {
+              tile.textContent = d;
+            }
+          }
+        });
+      }
+
+      function fetchCount() {
+        fetch('/api/stats', { cache: 'no-store' })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data || typeof data.count !== 'number') return;
+            if (data.count > lastCount) { lastCount = data.count; animateToCount(data.count); }
+          })
+          .catch(function () {});
+      }
+
+      var lastCount = BASELINE;
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', fetchCount);
+      } else {
+        fetchCount();
+      }
+
+      // Re-fetch every 2 minutes while tab is open
+      setInterval(fetchCount, 120000);
+    })();
   </script>
 </body>
 
