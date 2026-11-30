@@ -1,6 +1,6 @@
 // api/stats.js — Vercel Edge Function
-// Runs: SELECT COUNT(*) FROM public.habit_completions via Supabase PostgREST.
-// Cached in browser for 60s and at CDN edge for 5 min (s-maxage=300).
+// Counts rows in public.habit_completions via Supabase PostgREST (Prefer: count=exact).
+// Cached in browser for 60s and at CDN edge for 5 min (s-maxage=300) on success.
 
 export const config = { runtime: 'edge' };
 
@@ -8,11 +8,10 @@ const SUPABASE_URL = process.env.SUPABASE_URL;
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
 const BASELINE = 1156;
 
-const HEADERS = {
+const BASE_HEADERS = {
   'Access-Control-Allow-Origin': 'https://habitick.app',
   'Access-Control-Allow-Methods': 'GET, HEAD',
   'Content-Type': 'application/json; charset=utf-8',
-  'Cache-Control': 'public, max-age=60, s-maxage=300, stale-while-revalidate=60',
   'X-Content-Type-Options': 'nosniff',
 };
 
@@ -20,32 +19,48 @@ export default async function handler(req) {
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     return new Response(JSON.stringify({ error: 'Method Not Allowed' }), {
       status: 405,
-      headers: { ...HEADERS, Allow: 'GET, HEAD' },
+      headers: { ...BASE_HEADERS, Allow: 'GET, HEAD' },
     });
   }
 
   if (!SUPABASE_URL || !SUPABASE_SERVICE_KEY) {
-    return new Response(JSON.stringify({ count: BASELINE }), { status: 200, headers: HEADERS });
+    return new Response(JSON.stringify({ count: BASELINE }), {
+      status: 200,
+      headers: { ...BASE_HEADERS, 'Cache-Control': 'no-store', 'X-Stats-Source': 'missing-env' },
+    });
   }
 
   try {
-    const res = await fetch(`${SUPABASE_URL}/rest/v1/habit_completions?select=count()`, {
+    const baseUrl = SUPABASE_URL.replace(/\/+$/, '');
+    const res = await fetch(`${baseUrl}/rest/v1/habit_completions?select=*`, {
+      method: 'HEAD',
       headers: {
         apikey: SUPABASE_SERVICE_KEY,
         Authorization: `Bearer ${SUPABASE_SERVICE_KEY}`,
-        Accept: 'application/json',
+        Prefer: 'count=exact',
       },
       signal: AbortSignal.timeout(4000),
     });
 
     if (!res.ok) throw new Error(`Supabase ${res.status}`);
 
-    const data = await res.json();
-    const raw = Array.isArray(data) && data[0] ? Number.parseInt(data[0].count, 10) : Number.NaN;
-    const count = Number.isNaN(raw) ? BASELINE : Math.max(raw, BASELINE);
+    const contentRange = res.headers.get('content-range') || '';
+    const total = Number.parseInt(contentRange.split('/')[1], 10);
+    if (Number.isNaN(total)) throw new Error('Missing content-range');
 
-    return new Response(JSON.stringify({ count }), { status: 200, headers: HEADERS });
+    const count = Math.max(total, BASELINE);
+    return new Response(JSON.stringify({ count }), {
+      status: 200,
+      headers: {
+        ...BASE_HEADERS,
+        'Cache-Control': 'public, max-age=60, s-maxage=300, stale-while-revalidate=60',
+        'X-Stats-Source': 'supabase',
+      },
+    });
   } catch {
-    return new Response(JSON.stringify({ count: BASELINE }), { status: 200, headers: HEADERS });
+    return new Response(JSON.stringify({ count: BASELINE }), {
+      status: 200,
+      headers: { ...BASE_HEADERS, 'Cache-Control': 'no-store', 'X-Stats-Source': 'fallback' },
+    });
   }
 }
