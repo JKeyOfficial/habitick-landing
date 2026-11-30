@@ -67,6 +67,12 @@
       ]
     },
     {
+      "source": "/css/(.*).css",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=604800" }
+      ]
+    },
+    {
       "source": "/site.webmanifest",
       "headers": [
         { "key": "Content-Type", "value": "application/manifest+json" },

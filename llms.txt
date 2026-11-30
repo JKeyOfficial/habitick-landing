@@ -1,0 +1,36 @@
+# HabiTick
+
+> HabiTick is a minimalist, guilt-free habit tracker, daily routine planner, and to-do list built for consistency without streak anxiety.
+
+HabiTick helps people build lasting habits without all-or-nothing burnout. Unlike traditional habit trackers that reset your streak to zero after a single missed day, HabiTick includes smart streaks with scheduled rest days, Streak Shields, Holiday Mode, completion-rate analytics, a daily reflection journal, and an integrated priority to-do list.
+
+Available on the web (`https://app.habitick.app`), Android (`https://play.google.com/store/apps/details?id=pro.habitick.app.twa`), and iOS via Safari PWA.
+
+## Pricing
+
+- **Free Tier (£0)**: Up to 7 habits, daily to-do list, smart streak tracking, completion analytics, Holiday Mode, and 3 Streak Shields.
+- **Pro Monthly (£0.99/month)**: Unlimited habits, 5 Streak Shields, AI-powered habit insights, and priority support.
+- **Pro Lifetime (£12.99 one-time)**: Full Pro access with no recurring subscription.
+
+## Core Pages
+
+- [Home](https://habitick.app/): Product overview, features, pricing, and FAQ.
+- [Web App](https://app.habitick.app): Launch HabiTick in the browser or install as a PWA.
+- [Articles & Guides](https://habitick.app/articles): Habit-building guides, comparisons, and tutorials.
+- [About Jacob Holmes](https://habitick.app/about): Creator story and developer links.
+
+## Guides & Comparisons
+
+- [50 Habit Ideas to Build a Better Life](https://habitick.app/articles/50-habit-ideas-to-build-a-better-life): Categorized habit ideas across health, productivity, mindfulness, and finance.
+- [HabiTick vs TickTick](https://habitick.app/articles/habitick-vs-ticktick): Comparison of HabiTick and TickTick on simplicity, streak philosophy, and subscription-free pricing.
+- [Why Habit Trackers Fail for ADHD](https://habitick.app/articles/why-habit-trackers-fail-adhd): Why rigid streaks backfire for ADHD brains and how flexible tracking helps.
+- [Why Most Habit Apps Fail](https://habitick.app/articles/why-most-habit-apps-fail): Why all-or-nothing streaks cause burnout and how HabiTick solves it.
+- [How to Install HabiTick on iOS](https://habitick.app/articles/how-to-install-habitick-on-ios): 3-step guide to installing HabiTick on iPhone or iPad via Safari.
+
+## Community & Contact
+
+- [Discord Community](https://habitick.app/discord)
+- [Email](mailto:hello@habitick.pro)
+- [Privacy Policy](https://habitick.app/privacy)
+- [Terms of Service](https://habitick.app/terms)
+
