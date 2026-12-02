@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HabiTick Docs | Lightweight, Privacy-Focused Note &amp; Document Editor</title>
+  <meta name="author" content="HabiTick" />
+  <meta name="description"
+    content="HabiTick Docs is a lightweight, modern, privacy-focused document service that does less, better. Built for taking notes on the go with predefined study tags and Focus Mode." />
+  <link rel="canonical" href="https://habitick.app/docs" />
+  <meta name="keywords"
+    content="HabiTick Docs, lightweight document editor, privacy-focused notes, student note taking app, focus mode editor, university lecture notes, minimalist docs" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="HabiTick Docs" />
+
+  <!-- Search Engine Image & Thumbnail -->
+  <meta name="thumbnail" content="https://habitick.app/habitick-og-image.png" />
+  <link rel="image_src" href="https://habitick.app/habitick-og-image.png" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://habitick.app/docs" />
+  <meta property="og:title" content="HabiTick Docs | Lightweight, Privacy-Focused Document Service" />
+  <meta property="og:description"
+    content="A lightweight, modern, privacy-focused document service that does less, better. Built-in predefined tags and Focus Mode for distraction-free study and notes." />
+  <meta property="og:image" content="https://habitick.app/habitick-og-social.png" />
+  <meta property="og:image:secure_url" content="https://habitick.app/habitick-og-social.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="489" />
+  <meta property="og:image:alt" content="HabiTick Docs — Does less, better" />
+  <meta property="og:site_name" content="HabiTick" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@habitick" />
+  <meta name="twitter:creator" content="@habitick" />
+  <meta name="twitter:url" content="https://habitick.app/docs" />
+  <meta name="twitter:title" content="HabiTick Docs | Lightweight, Privacy-Focused Document Service" />
+  <meta name="twitter:description"
+    content="A lightweight, modern, privacy-focused document service that does less, better. Built-in predefined tags and Focus Mode for distraction-free study and notes." />
+  <meta name="twitter:image" content="https://habitick.app/habitick-og-social.png" />
+  <meta name="twitter:image:alt" content="HabiTick Docs — Does less, better" />
+
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet" />
+
+  <!-- Browser Tab & Taskbar Icons -->
+  <link rel="icon" type="image/svg+xml" href="/habitick-blue-logo.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+  <!-- Search Engine Snippets & Crawlers -->
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-search-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-search-96x96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-search-192x192.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://habitick.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "HabiTick Docs",
+            "item": "https://habitick.app/docs"
+          }
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://habitick.app/docs#webpage",
+        "url": "https://habitick.app/docs",
+        "name": "HabiTick Docs | Lightweight, Privacy-Focused Note & Document Editor",
+        "description": "HabiTick Docs is a lightweight, modern, privacy-focused document service that does less, better.",
+        "isPartOf": {
+          "@id": "https://habitick.app/#website"
+        },
+        "about": {
+          "@id": "https://habitick.app/docs#software"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://habitick.app/docs#software",
+        "name": "HabiTick Docs",
+        "operatingSystem": "Web",
+        "applicationCategory": "ProductivityApplication",
+        "applicationSubCategory": "Document Editor & Note-Taking",
+        "url": "https://docs.habitick.app",
+        "description": "A lightweight, modern, privacy-focused document service that does less, better. Features built-in predefined tags for study revision and Focus Mode.",
+        "featureList": [
+          "Lightweight framework built for poor internet connectivity",
+          "Built-in predefined tags for school studies and revision",
+          "Focus Mode that automatically closes the sidebar",
+          "Refined, clutter-free UI for typical users",
+          "Privacy-focused document service"
+        ],
+        "author": {
+          "@id": "https://habitick.app/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://habitick.app/docs#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is HabiTick Docs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "HabiTick Docs is a lightweight, modern, privacy-focused document service that does less, better. Built on the same framework as HabiTick, it is designed for taking clean notes on the go without the clutter of traditional web document editors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Focus Mode work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When Focus Mode is enabled, HabiTick Docs automatically closes the sidebar, giving you a clean, distraction-free writing surface so you can concentrate on your work."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do predefined tags help with school and university studies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Built-in, predefined tags make it effortless to differentiate between notes — such as lectures, summaries, and revision sheets — without having to build or maintain complex folder systems."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does HabiTick Docs work well with poor internet connectivity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Because HabiTick Docs is built on the same lightweight framework as the main HabiTick app, it is ideal for taking notes on the go, including during university lectures where internet connectivity may be poor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is HabiTick Docs simpler than other web document editors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Other web-based document editors are often feature-rich but cluttered. Power users use dedicated desktop programs, not mobile or web applications, and HabiTick Docs reflects this by refining the UI for typical users."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/landing.css" />
+  <style>
+    /* ── Centered Marketing Hero for Wide Desktop Screenshot ── */
+    .docs-hero .hero-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      max-width: 1120px;
+      padding: 64px 24px 72px;
+      gap: 44px;
+    }
+
+    .docs-hero .hero-content {
+      max-width: 740px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .docs-hero .hero-sub {
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .docs-hero .hero-cta {
+      justify-content: center;
+    }
+
+    .docs-hero .hero-trust-badges {
+      justify-content: center;
+    }
+
+    /* ── Marketing Screenshot Stage (Hero) ── */
+    .docs-hero-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      max-width: 1040px;
+    }
+
+    .docs-stage-glow {
+      position: absolute;
+      width: 78%;
+      height: 80%;
+      background: radial-gradient(ellipse at center, rgba(59, 130, 246, 0.28) 0%, rgba(16, 185, 129, 0.12) 48%, transparent 74%);
+      filter: blur(48px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .docs-frame-main {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      background: linear-gradient(145deg, rgba(30, 41, 59, 0.78), rgba(10, 15, 26, 0.96));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow:
+        0 32px 90px rgba(0, 0, 0, 0.68),
+        0 0 0 1px rgba(59, 130, 246, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .docs-hero-stage:hover .docs-frame-main {
+      transform: translateY(-4px);
+      box-shadow:
+        0 40px 100px rgba(0, 0, 0, 0.75),
+        0 0 44px rgba(59, 130, 246, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .docs-frame-chrome {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 12px 10px;
+    }
+
+    .docs-frame-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .docs-frame-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .docs-frame-dots span:nth-child(1) { background: #ef4444; opacity: 0.8; }
+    .docs-frame-dots span:nth-child(2) { background: #f59e0b; opacity: 0.8; }
+    .docs-frame-dots span:nth-child(3) { background: #10b981; opacity: 0.8; }
+
+    .docs-frame-pill {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-2);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 3px 14px;
+      border-radius: 999px;
+    }
+
+    .docs-frame-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    /* ── Marketing Showcase Section ── */
+    .docs-showcase-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 0.85fr;
+      gap: 28px;
+      max-width: 1100px;
+      margin: 0 auto;
+      align-items: stretch;
+    }
+
+    .docs-showcase-card {
+      background: linear-gradient(160deg, rgba(17, 24, 39, 0.88), rgba(10, 15, 26, 0.95));
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 20px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.25s, transform 0.25s;
+    }
+
+    .docs-showcase-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.12), transparent 60%);
+      pointer-events: none;
+    }
+
+    .docs-showcase-card:hover {
+      border-color: rgba(59, 130, 246, 0.35);
+      transform: translateY(-3px);
+    }
+
+    .docs-showcase-header {
+      text-align: left;
+      position: relative;
+      z-index: 1;
+    }
+
+    .docs-showcase-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #93c5fd;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .docs-showcase-title {
+      font-family: 'Syne', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .docs-showcase-desc {
+      font-size: 14.5px;
+      color: var(--text-2);
+      line-height: 1.6;
+    }
+
+    .docs-showcase-media {
+      position: relative;
+      z-index: 1;
+      background: #080d18;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 8px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .docs-showcase-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .docs-showcase-media--sidebar img {
+      max-width: 240px;
+    }
+
+    @media (max-width: 900px) {
+      .docs-hero .hero-inner {
+        padding: 40px 16px 48px;
+        gap: 32px;
+      }
+
+      .docs-showcase-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <!-- Vercel Web Analytics -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+
+<body>
+
+  <!-- Nav -->
+  <nav>
+    <a href="/" class="nav-logo">
+      <div class="nav-logo-icon"><img src="/habitick-blue-logo.webp" alt="HabiTick Logo" width="32" height="32" /></div>
+      <span class="nav-logo-text">HabiTick</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#why">Why Docs</a>
+      <a href="#faq">FAQ</a>
+      <a href="/">Main App</a>
+      <a href="/articles">Articles</a>
+    </div>
+    <div class="nav-actions">
+      <a href="https://docs.habitick.app" class="btn btn-ghost">Sign in</a>
+      <a href="https://docs.habitick.app" class="btn btn-primary">Open Docs</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero docs-hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <h1>Documents that do <span>less, better</span></h1>
+        <p class="hero-sub">HabiTick Docs is a lightweight, modern, privacy-focused document service that does less,
+          better. Built on the same framework as the main app, it's perfect for taking notes on the go — such as during
+          university lectures where internet connectivity may be poor.</p>
+        <div class="hero-cta">
+          <a href="https://docs.habitick.app" class="btn btn-primary btn-large">Open HabiTick Docs →</a>
+          <a href="/" class="btn btn-ghost btn-large">Explore Main App</a>
+        </div>
+        <p class="hero-note">Refined UI for typical users &nbsp;·&nbsp; <strong>No clutter, no bloat</strong></p>
+        <div class="hero-trust">
+          <div class="hero-trust-badges">
+            <div class="hero-trust-badge">
+              <div class="hero-trust-badge-icon"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
+              Privacy-Focused
+            </div>
+            <div class="hero-trust-badge">
+              <div class="hero-trust-badge-icon"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg></div>
+              Predefined Tags
+            </div>
+            <div class="hero-trust-badge">
+              <div class="hero-trust-badge-icon"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></div>
+              Focus Mode
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marketing Screenshot Stage -->
+      <div class="docs-hero-stage">
+        <div class="docs-stage-glow" aria-hidden="true"></div>
+        <div class="docs-frame-main">
+          <div class="docs-frame-chrome">
+            <div class="docs-frame-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="docs-frame-pill">docs.habitick.app</div>
+            <div style="width: 36px;" aria-hidden="true"></div>
+          </div>
+          <img src="docs-hero-editor.png"
+            alt="HabiTick Docs editor interface showing clean writing canvas, Focus On toggle, font switcher, and lecture notes sidebar"
+            class="docs-frame-img" loading="eager" fetchpriority="high" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-strip reveal">
+    <div class="stat">
+      <div class="stat-val">0</div>
+      <div class="stat-label">cluttered menus or bloat</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">1-Click</div>
+      <div class="stat-label">Focus Mode sidebar collapse</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">Built-in</div>
+      <div class="stat-label">predefined tags for revision</div>
+    </div>
+    <div class="stat">
+      <div class="stat-val">Light</div>
+      <div class="stat-label">for poor lecture Wi-Fi</div>
+    </div>
+  </div>
+
+  <!-- Product Showcase -->
+  <section style="padding-bottom: 24px;">
+    <div style="text-align:center; max-width:1100px; margin:0 auto;">
+      <div class="section-label">Inside HabiTick Docs</div>
+      <h2 style="margin:0 auto 16px;">Organized for Study. Built for Speed.</h2>
+      <p class="section-sub" style="margin:0 auto 48px;">Find any lecture note in seconds with predefined tags, clean
+        study folders, and a distraction-free Focus Mode.</p>
+      <div class="docs-showcase-grid reveal">
+        <div class="docs-showcase-card">
+          <div class="docs-showcase-header">
+            <span class="docs-showcase-badge">HabiTick Files</span>
+            <div class="docs-showcase-title">Dedicated Folders for Every Module</div>
+            <p class="docs-showcase-desc">Keep Lecture Notes, Exam Revision, Essays &amp; Papers, and Daily Reflections
+              cleanly separated — with word counts and instant search.</p>
+          </div>
+          <div class="docs-showcase-media">
+            <img src="docs-files-view.jpg"
+              alt="HabiTick Files view showing Lecture Notes, Exam Revision, Essays and Papers folders with document cards"
+              loading="lazy" />
+          </div>
+        </div>
+        <div class="docs-showcase-card">
+          <div class="docs-showcase-header">
+            <span class="docs-showcase-badge">Predefined Tags</span>
+            <div class="docs-showcase-title">Filter Notes in One Tap</div>
+            <p class="docs-showcase-desc">Switch between All, Lecture, Study, and Essay tags or hit Cmd+K to jump
+              straight to any note. Enable Focus Mode to collapse the sidebar automatically.</p>
+          </div>
+          <div class="docs-showcase-media docs-showcase-media--sidebar">
+            <img src="docs-sidebar-tags.png"
+              alt="HabiTick Docs sidebar showing Search notes, New Note button, Finder, Templates, and predefined Lecture, Study, and Essay tags"
+              loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div style="text-align:center; max-width:1100px; margin:0 auto;">
+      <div class="section-label">Features</div>
+      <h2 style="margin:0 auto 16px;">Refined for Typical Users, Not Cluttered</h2>
+      <p class="section-sub" style="margin:0 auto 56px;">Unlike other web-based document editors, which are feature-rich
+        but cluttered, we've refined our UI to be perfect for typical users.</p>
+      <div class="features-grid reveal">
+        <div class="feature-card">
+          <div class="feature-icon icon-blue"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
+          <div class="feature-title">Lightweight &amp; Modern</div>
+          <div class="feature-desc">Built on the same framework as the main HabiTick app, HabiTick Docs stays fast,
+            modern, and responsive without heavy scripts slowing you down.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-teal"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg></div>
+          <div class="feature-title">Ready for Poor Connections</div>
+          <div class="feature-desc">Perfect for taking notes on the go, such as during university lectures where internet
+            connectivity may be poor or unreliable.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-purple"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg></div>
+          <div class="feature-title">Predefined Study Tags</div>
+          <div class="feature-desc">With built-in, predefined tags, it's perfect for school studies, where differentiating
+            between notes is key to effective revision.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-amber"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg></div>
+          <div class="feature-title">Focus Mode</div>
+          <div class="feature-desc">When enabled, Focus Mode automatically closes the sidebar, helping you focus on your
+            work without distractions.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-green"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></div>
+          <div class="feature-title">Privacy-Focused</div>
+          <div class="feature-desc">A privacy-focused document service designed to keep your notes, essays, and personal
+            thoughts yours — with no intrusive clutter.</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon icon-orange"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></div>
+          <div class="feature-title">Intentional Simplicity</div>
+          <div class="feature-desc">Power users use dedicated programs, not mobile or web applications; our application
+            reflects this with a clean, approachable UI.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why HabiTick Docs -->
+  <section id="why" class="diff-section">
+    <div class="diff-grid reveal">
+      <div>
+        <div class="section-label">Why HabiTick Docs</div>
+        <h2>Does less.<br />Does it better.</h2>
+        <p class="section-sub">Other web-based document editors pack in endless menus you rarely touch. HabiTick Docs
+          strips away the noise so you can actually write and revise.</p>
+        <a href="https://docs.habitick.app" class="btn btn-primary">Launch Docs →</a>
+      </div>
+      <div class="diff-cards">
+        <div class="diff-card">
+          <div class="diff-card-icon icon-blue"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></div>
+          <div>
+            <div class="diff-card-title">Built for typical web &amp; mobile users</div>
+            <div class="diff-card-desc">Power users use dedicated programs, not mobile or web applications; our
+              application reflects this. Every screen is refined for clarity and speed.</div>
+          </div>
+        </div>
+        <div class="diff-card">
+          <div class="diff-card-icon icon-purple"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg></div>
+          <div>
+            <div class="diff-card-title">Made for lectures &amp; effective revision</div>
+            <div class="diff-card-desc">With built-in, predefined tags, differentiating between notes is effortless —
+              keeping your school and university revision organized from day one.</div>
+          </div>
+        </div>
+        <div class="diff-card">
+          <div class="diff-card-icon icon-green"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+          <div>
+            <div class="diff-card-title">Same fast framework as HabiTick</div>
+            <div class="diff-card-desc">Built on the same lightweight framework as the main app, so it opens fast and
+              stays reliable even when lecture hall Wi-Fi drops out.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq-section reveal">
+    <div style="text-align:center;">
+      <div class="section-label">FAQ</div>
+      <h2 style="margin:0 auto 16px;">Frequently Asked Questions</h2>
+      <p class="section-sub" style="margin:0 auto 16px;">Everything you need to know about HabiTick Docs, Focus Mode,
+        and how it pairs with the main HabiTick app.</p>
+    </div>
+    <div class="faq-grid">
+      <details class="faq-item" open>
+        <summary class="faq-summary">
+          <span>What is HabiTick Docs?</span>
+          <span class="faq-icon">▼</span>
+        </summary>
+        <div class="faq-content">
+          HabiTick Docs is a lightweight, modern, privacy-focused document service that does less, better. Built on the
+          same framework as the main HabiTick app, it gives you a clean, fast place to write and organize notes without
+          clutter.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-summary">
+          <span>How does Focus Mode work?</span>
+          <span class="faq-icon">▼</span>
+        </summary>
+        <div class="faq-content">
+          When Focus Mode is enabled, HabiTick Docs automatically closes the sidebar, leaving only your document in view
+          so you can focus on your work without distractions.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-summary">
+          <span>Why use built-in, predefined tags?</span>
+          <span class="faq-icon">▼</span>
+        </summary>
+        <div class="faq-content">
+          Predefined tags make it quick and consistent to differentiate between notes — ideal for school and university
+          studies where separating lectures, summaries, and revision materials is key to effective revision.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-summary">
+          <span>Is it good for university lectures with poor internet?</span>
+          <span class="faq-icon">▼</span>
+        </summary>
+        <div class="faq-content">
+          Yes. HabiTick Docs is lightweight and built on the same framework as the main app, making it ideal for taking
+          notes on the go — including during university lectures where internet connectivity may be poor.
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-summary">
+          <span>Why does HabiTick Docs have fewer features than other web editors?</span>
+          <span class="faq-icon">▼</span>
+        </summary>
+        <div class="faq-content">
+          Unlike other web-based document editors, which are feature-rich but cluttered, we've refined our UI to be
+          perfect for typical users. Power users use dedicated programs, not mobile or web applications — and our
+          application reflects that.
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="download-section reveal">
+    <div class="download-box">
+      <h2>Write without the clutter</h2>
+      <p>Open HabiTick Docs directly in your browser and start taking cleaner, better-organized notes today.</p>
+      <div class="download-actions">
+        <a href="https://docs.habitick.app" class="btn btn-primary btn-large">Open docs.habitick.app →</a>
+        <a href="/" class="btn btn-ghost btn-large">Back to HabiTick</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <a href="/" class="footer-logo">
+      <img src="/habitick-blue-logo.webp" alt="HabiTick Logo" width="32" height="32" /> HabiTick
+    </a>
+    <div class="footer-links">
+      <a href="/about">About</a>
+      <a href="/docs">Docs</a>
+      <a href="/articles">Articles</a>
+      <a href="https://app.habitick.app">App</a>
+      <a href="https://docs.habitick.app">HabiTick Docs</a>
+      <a href="https://play.google.com/store/apps/details?id=pro.habitick.app.twa" target="_blank"
+        rel="noopener noreferrer">Google Play</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+      <a href="mailto:hello@habitick.pro">Contact</a>
+      <a href="https://x.com/habitick" target="_blank" rel="noopener noreferrer" aria-label="X (formerly Twitter)"
+        class="footer-social-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path
+            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126h-1.97z" />
+        </svg>
+      </a>
+      <a href="https://www.instagram.com/habitick/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+        class="footer-social-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+      </a>
+      <a href="https://www.linkedin.com/in/jacob-n-holmes/" target="_blank" rel="noopener noreferrer"
+        aria-label="LinkedIn" class="footer-social-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path
+            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+        </svg>
+      </a>
+      <a href="https://www.youtube.com/@jkey/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+        class="footer-social-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path
+            d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.517 3.545 12 3.545 12 3.545s-7.516 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.872.507 9.388.507 9.388.507s7.517 0 9.389-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+        </svg>
+      </a>
+      <a href="https://discord.gg/4gHGQdTbRN" target="_blank" rel="noopener noreferrer" aria-label="Discord"
+        class="footer-social-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path
+            d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z" />
+        </svg>
+      </a>
+    </div>
+    <div class="footer-copy">© 2026 HabiTick. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Smooth anchor scrolling
+    let scrollAnimId = null;
+
+    function smoothScrollTo(targetPosition, duration = 800) {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        window.scrollTo(0, targetPosition);
+        return;
+      }
+
+      if (scrollAnimId) cancelAnimationFrame(scrollAnimId);
+
+      const startPosition = window.pageYOffset || document.documentElement.scrollTop;
+      const distance = targetPosition - startPosition;
+      let startTime = null;
+
+      function animation(currentTime) {
+        if (startTime === null) startTime = currentTime;
+        const timeElapsed = currentTime - startTime;
+        const progress = Math.min(timeElapsed / duration, 1);
+        const ease = progress < 0.5
+          ? 4 * progress * progress * progress
+          : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+
+        window.scrollTo(0, startPosition + distance * ease);
+
+        if (timeElapsed < duration) {
+          scrollAnimId = requestAnimationFrame(animation);
+        } else {
+          scrollAnimId = null;
+        }
+      }
+
+      scrollAnimId = requestAnimationFrame(animation);
+    }
+
+    window.addEventListener('wheel', () => {
+      if (scrollAnimId) {
+        cancelAnimationFrame(scrollAnimId);
+        scrollAnimId = null;
+      }
+    }, { passive: true });
+
+    window.addEventListener('touchmove', () => {
+      if (scrollAnimId) {
+        cancelAnimationFrame(scrollAnimId);
+        scrollAnimId = null;
+      }
+    }, { passive: true });
+
+    document.querySelectorAll('a[href*="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        const hashIndex = href.indexOf('#');
+        if (hashIndex === -1) return;
+        const targetId = href.substring(hashIndex);
+        if (!targetId || targetId === '#') return;
+
+        const pathPart = href.substring(0, hashIndex);
+        const isCurrentPage = !pathPart || pathPart === '/docs' || pathPart === window.location.pathname;
+
+        if (isCurrentPage) {
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            e.preventDefault();
+            const navOffset = 70;
+            const elementPosition = targetElement.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - navOffset;
+            smoothScrollTo(offsetPosition, 850);
+          }
+        }
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+
+</html>
+
