@@ -70,6 +70,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- HabiTick Guides & Full Documentation -->
+  <url>
+    <loc>https://habitick.app/guides</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- HabiTick Docs Landing Page -->
   <url>
     <loc>https://habitick.app/docs</loc>
