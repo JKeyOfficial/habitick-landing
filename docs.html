@@ -4,13 +4,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HabiTick Docs | Lightweight, Privacy-Focused Note &amp; Document Editor</title>
+  <title>HabiTick Docs | Lightweight, Privacy-Focused Document Editor</title>
   <meta name="author" content="HabiTick" />
   <meta name="description"
-    content="HabiTick Docs is a lightweight, privacy-focused note editor that does less, better. Take distraction-free notes anywhere with study tags and Focus Mode." />
+    content="HabiTick Docs is a lightweight, privacy-focused document &amp; note editor that does less, better. Write distraction-free with Focus Mode and study tags." />
   <link rel="canonical" href="https://habitick.app/docs" />
   <meta name="keywords"
-    content="HabiTick Docs, lightweight document editor, privacy-focused notes, student note taking app, focus mode editor, university lecture notes, minimalist docs" />
+    content="HabiTick Docs, habitick docs, lightweight document editor, privacy-focused notes, student note taking app, focus mode editor, university lecture notes, minimalist docs" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 
   <meta name="theme-color" content="#2563eb" />
@@ -20,21 +20,21 @@
   <meta name="apple-mobile-web-app-title" content="HabiTick Docs" />
 
   <!-- Search Engine Image & Thumbnail -->
-  <meta name="thumbnail" content="https://habitick.app/habitick-og-image.png" />
-  <link rel="image_src" href="https://habitick.app/habitick-og-image.png" />
+  <meta name="thumbnail" content="https://habitick.app/docs-hero-editor.png" />
+  <link rel="image_src" href="https://habitick.app/docs-hero-editor.png" />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://habitick.app/docs" />
-  <meta property="og:title" content="HabiTick Docs | Lightweight, Privacy-Focused Document Service" />
+  <meta property="og:title" content="HabiTick Docs | Lightweight, Privacy-Focused Document Editor" />
   <meta property="og:description"
-    content="A lightweight, modern, privacy-focused document service that does less, better. Built-in predefined tags and Focus Mode for distraction-free study and notes." />
-  <meta property="og:image" content="https://habitick.app/habitick-og-social.png" />
-  <meta property="og:image:secure_url" content="https://habitick.app/habitick-og-social.png" />
+    content="HabiTick Docs is a lightweight, privacy-focused document &amp; note editor that does less, better. Write distraction-free with Focus Mode and study tags." />
+  <meta property="og:image" content="https://habitick.app/docs-hero-editor.png" />
+  <meta property="og:image:secure_url" content="https://habitick.app/docs-hero-editor.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="489" />
-  <meta property="og:image:alt" content="HabiTick Docs — Does less, better" />
+  <meta property="og:image:height" content="486" />
+  <meta property="og:image:alt" content="HabiTick Docs editor interface — Lightweight, privacy-focused document editor" />
   <meta property="og:site_name" content="HabiTick" />
   <meta property="og:locale" content="en_US" />
 
@@ -43,11 +43,14 @@
   <meta name="twitter:site" content="@habitick" />
   <meta name="twitter:creator" content="@habitick" />
   <meta name="twitter:url" content="https://habitick.app/docs" />
-  <meta name="twitter:title" content="HabiTick Docs | Lightweight, Privacy-Focused Document Service" />
+  <meta name="twitter:title" content="HabiTick Docs | Lightweight, Privacy-Focused Document Editor" />
   <meta name="twitter:description"
-    content="A lightweight, modern, privacy-focused document service that does less, better. Built-in predefined tags and Focus Mode for distraction-free study and notes." />
-  <meta name="twitter:image" content="https://habitick.app/habitick-og-social.png" />
-  <meta name="twitter:image:alt" content="HabiTick Docs — Does less, better" />
+    content="HabiTick Docs is a lightweight, privacy-focused document &amp; note editor that does less, better. Write distraction-free with Focus Mode and study tags." />
+  <meta name="twitter:image" content="https://habitick.app/docs-hero-editor.png" />
+  <meta name="twitter:image:alt" content="HabiTick Docs editor interface — Lightweight, privacy-focused document editor" />
+
+  <!-- Preload Critical LCP Image for Core Web Vitals -->
+  <link rel="preload" as="image" href="/docs-hero-editor.png" fetchpriority="high" />
 
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
@@ -75,6 +78,34 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "Organization",
+        "@id": "https://habitick.app/#organization",
+        "name": "HabiTick",
+        "url": "https://habitick.app",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://habitick.app/habitick-blue-logo.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": [
+          "https://x.com/habitick",
+          "https://www.instagram.com/habitick/",
+          "https://www.linkedin.com/in/jacob-n-holmes/",
+          "https://www.youtube.com/@jkey/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://habitick.app/#website",
+        "url": "https://habitick.app/",
+        "name": "HabiTick",
+        "publisher": {
+          "@id": "https://habitick.app/#organization"
+        },
+        "inLanguage": "en-US"
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {
@@ -95,10 +126,23 @@
         "@type": "WebPage",
         "@id": "https://habitick.app/docs#webpage",
         "url": "https://habitick.app/docs",
-        "name": "HabiTick Docs | Lightweight, Privacy-Focused Note & Document Editor",
-        "description": "HabiTick Docs is a lightweight, modern, privacy-focused document service that does less, better.",
+        "name": "HabiTick Docs | Lightweight, Privacy-Focused Document Editor",
+        "description": "HabiTick Docs is a lightweight, privacy-focused document & note editor that does less, better. Write distraction-free with Focus Mode and study tags.",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-30",
+        "inLanguage": "en-US",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://habitick.app/docs-hero-editor.png",
+          "width": 1024,
+          "height": 486
+        },
+        "image": "https://habitick.app/docs-hero-editor.png",
         "isPartOf": {
           "@id": "https://habitick.app/#website"
+        },
+        "mainEntity": {
+          "@id": "https://habitick.app/docs#software"
         },
         "about": {
           "@id": "https://habitick.app/docs#software"
@@ -108,19 +152,38 @@
         "@type": "SoftwareApplication",
         "@id": "https://habitick.app/docs#software",
         "name": "HabiTick Docs",
+        "alternateName": ["Habitick Docs", "HabiTick Documents"],
         "operatingSystem": "Web",
         "applicationCategory": "ProductivityApplication",
         "applicationSubCategory": "Document Editor & Note-Taking",
-        "url": "https://docs.habitick.app",
-        "description": "A lightweight, modern, privacy-focused document service that does less, better. Features built-in predefined tags for study revision and Focus Mode.",
+        "url": "https://habitick.app/docs",
+        "installUrl": "https://docs.habitick.app",
+        "image": "https://habitick.app/docs-hero-editor.png",
+        "screenshot": [
+          "https://habitick.app/docs-hero-editor.png",
+          "https://habitick.app/docs-files-view.jpg",
+          "https://habitick.app/docs-sidebar-tags.png"
+        ],
+        "description": "HabiTick Docs is a lightweight, modern, privacy-focused document and note editor that does less, better. Features built-in predefined tags for study revision, folders, and Focus Mode.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0.00",
+          "priceCurrency": "GBP",
+          "availability": "https://schema.org/InStock",
+          "url": "https://docs.habitick.app"
+        },
         "featureList": [
           "Lightweight framework built for poor internet connectivity",
           "Built-in predefined tags for school studies and revision",
           "Focus Mode that automatically closes the sidebar",
+          "Dedicated folders with word counts and Cmd+K search",
           "Refined, clutter-free UI for typical users",
           "Privacy-focused document service"
         ],
         "author": {
+          "@id": "https://habitick.app/#organization"
+        },
+        "publisher": {
           "@id": "https://habitick.app/#organization"
         }
       },
@@ -166,6 +229,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Other web-based document editors are often feature-rich but cluttered. Power users use dedicated desktop programs, not mobile or web applications, and HabiTick Docs reflects this by refining the UI for typical users."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I find HabiTick help guides and feature documentation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "HabiTick Docs is our lightweight note and document editor at docs.habitick.app. If you are looking for step-by-step help guides for HabiTick's habit tracker features like Smart Streaks, Streak Shields, and Holiday Mode, visit HabiTick Guides at habitick.app/guides."
             }
           }
         ]
@@ -431,7 +502,7 @@
   <div class="hero docs-hero">
     <div class="hero-inner">
       <div class="hero-content">
-        <h1>Documents that do <span>less, better</span></h1>
+        <h1>HabiTick Docs — <span>does less, better</span></h1>
         <p class="hero-sub">HabiTick Docs is a lightweight, modern, privacy-focused document service that does less,
           better. Built on the same framework as the main app, it's perfect for taking notes on the go — such as during
           university lectures where internet connectivity may be poor.</p>
@@ -469,9 +540,9 @@
             <div class="docs-frame-pill">docs.habitick.app</div>
             <div style="width: 36px;" aria-hidden="true"></div>
           </div>
-          <img src="docs-hero-editor.png"
+          <img src="/docs-hero-editor.png"
             alt="HabiTick Docs editor interface showing clean writing canvas, Focus On toggle, font switcher, and lecture notes sidebar"
-            class="docs-frame-img" loading="eager" fetchpriority="high" />
+            class="docs-frame-img" width="1024" height="486" loading="eager" fetchpriority="high" />
         </div>
       </div>
     </div>
@@ -513,9 +584,9 @@
               cleanly separated — with word counts and instant search.</p>
           </div>
           <div class="docs-showcase-media">
-            <img src="docs-files-view.jpg"
-              alt="HabiTick Files view showing Lecture Notes, Exam Revision, Essays and Papers folders with document cards"
-              loading="lazy" />
+            <img src="/docs-files-view.jpg"
+              alt="HabiTick Docs Files view showing Lecture Notes, Exam Revision, Essays and Papers folders with document cards"
+              width="1024" height="673" loading="lazy" />
           </div>
         </div>
         <div class="docs-showcase-card">
@@ -526,9 +597,9 @@
               straight to any note. Enable Focus Mode to collapse the sidebar automatically.</p>
           </div>
           <div class="docs-showcase-media docs-showcase-media--sidebar">
-            <img src="docs-sidebar-tags.png"
+            <img src="/docs-sidebar-tags.png"
               alt="HabiTick Docs sidebar showing Search notes, New Note button, Finder, Templates, and predefined Lecture, Study, and Essay tags"
-              loading="lazy" />
+              width="277" height="548" loading="lazy" />
           </div>
         </div>
       </div>
@@ -683,6 +754,18 @@
           application reflects that.
         </div>
       </details>
+      <details class="faq-item">
+        <summary class="faq-summary">
+          <span>Where can I find HabiTick help guides and feature documentation?</span>
+          <span class="faq-icon">▼</span>
+        </summary>
+        <div class="faq-content">
+          HabiTick Docs is our lightweight note and document editor at <a href="https://docs.habitick.app"
+            style="color:var(--accent); font-weight:600;">docs.habitick.app</a>. If you're looking for step-by-step
+          guides on using HabiTick's habit tracker features — including Smart Streaks, Streak Shields, and Holiday Mode
+          — visit <a href="/guides" style="color:var(--accent); font-weight:600;">HabiTick Guides</a>.
+        </div>
+      </details>
     </div>
   </section>
 
@@ -706,10 +789,10 @@
     <div class="footer-links">
       <a href="/about">About</a>
       <a href="/guides">Guides</a>
-      <a href="/docs">Docs</a>
+      <a href="/docs">HabiTick Docs</a>
       <a href="/articles">Articles</a>
       <a href="https://app.habitick.app">App</a>
-      <a href="https://docs.habitick.app">HabiTick Docs</a>
+      <a href="https://docs.habitick.app">Open Docs App</a>
       <a href="https://play.google.com/store/apps/details?id=pro.habitick.app.twa" target="_blank"
         rel="noopener noreferrer">Google Play</a>
       <a href="/privacy">Privacy Policy</a>

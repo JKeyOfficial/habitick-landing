@@ -15,8 +15,8 @@ Available on the web (`https://app.habitick.app`), Android (`https://play.google
 ## Core Pages
 
 - [Home](https://habitick.app/): Product overview, features, pricing, and FAQ.
-- [Guides & Documentation](https://habitick.app/guides): Full documentation covering setup, Smart Streaks, Streak Shields, Holiday Mode, To-Do Lists, Daily Journal, AI Insights, HabiTick Docs, pricing, and privacy.
-- [HabiTick Docs](https://habitick.app/docs): Lightweight, privacy-focused document service (`https://docs.habitick.app`) with predefined study tags and Focus Mode.
+- [HabiTick Docs](https://habitick.app/docs): Official page for HabiTick Docs — a lightweight, privacy-focused note and document editor (`https://docs.habitick.app`) with predefined study tags, folders, and Focus Mode.
+- [HabiTick Guides & Help Center](https://habitick.app/guides): Help guides covering setup, Smart Streaks, Streak Shields, Holiday Mode, To-Do Lists, Daily Journal, AI Insights, pricing, and privacy.
 - [Web App](https://app.habitick.app): Launch HabiTick in the browser or install as a PWA.
 - [Articles & Guides](https://habitick.app/articles): Habit-building guides, comparisons, and tutorials.
 - [About Jacob Holmes](https://habitick.app/about): Creator story and developer links.
