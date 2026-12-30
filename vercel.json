@@ -22,6 +22,11 @@
       "permanent": true
     },
     {
+      "source": "/pricing",
+      "destination": "/premium",
+      "permanent": true
+    },
+    {
       "source": "/discord",
       "destination": "https://discord.gg/4gHGQdTbRN",
       "permanent": false

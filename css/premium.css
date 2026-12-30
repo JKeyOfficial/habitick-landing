@@ -1,0 +1,252 @@
+/* ── Premium Page Styles (extends landing.css) ── */
+
+.premium-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 72px 24px 44px;
+  text-align: center;
+  background: var(--bg);
+}
+
+.premium-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 65% 55% at 50% 15%, rgba(59, 130, 246, 0.18), transparent 70%),
+    radial-gradient(ellipse 40% 45% at 80% 70%, rgba(16, 185, 129, 0.08), transparent 65%);
+  pointer-events: none;
+}
+
+.premium-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 740px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.premium-breadcrumbs {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-2);
+  margin-bottom: 20px;
+}
+
+.premium-breadcrumbs a {
+  color: var(--text-2);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.premium-breadcrumbs a:hover {
+  color: var(--text);
+}
+
+.premium-hero h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  max-width: 720px;
+  margin-bottom: 18px;
+}
+
+.premium-hero-sub {
+  font-size: 16.5px;
+  color: var(--text-2);
+  max-width: 580px;
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+.premium-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ── Plans Section ── */
+.premium-plans-section {
+  padding: 28px 48px 88px;
+  text-align: center;
+}
+
+.premium-plans-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 55% at 50% 45%, rgba(37, 99, 235, 0.12), transparent 72%);
+  pointer-events: none;
+}
+
+.premium-plans-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1060px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+.premium-plans-grid .pricing-card {
+  min-width: 0;
+  max-width: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.premium-plans-grid .pricing-card:hover {
+  transform: translateY(-4px);
+}
+
+.premium-plans-grid .pricing-features {
+  flex: 1;
+}
+
+.pricing-badge--emerald {
+  background: var(--accent-2);
+  color: #042f2e;
+}
+
+.pricing-subtitle {
+  font-size: 13.5px;
+  color: var(--text-2);
+  margin-bottom: 18px;
+  min-height: 42px;
+}
+
+.pricing-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.pricing-note--muted {
+  color: var(--text-2);
+  font-weight: 500;
+}
+
+/* ── Comparison Table ── */
+.premium-compare-section {
+  padding: 72px 48px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.premium-table-wrap {
+  position: relative;
+  z-index: 2;
+  max-width: 960px;
+  margin: 0 auto;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow);
+}
+
+.premium-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14.5px;
+}
+
+.premium-table th,
+.premium-table td {
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.premium-table thead th {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  background: rgba(15, 23, 42, 0.7);
+}
+
+.premium-table thead th.col-featured {
+  color: #60a5fa;
+}
+
+.premium-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.premium-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.premium-table td {
+  color: var(--text-2);
+}
+
+.premium-table td:first-child {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.table-check {
+  color: var(--accent-2);
+  font-weight: 700;
+}
+
+.table-dash {
+  color: var(--text-3);
+}
+
+.table-highlight {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ── Why Fair Pricing Cards ── */
+.premium-why-section {
+  padding: 72px 48px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .premium-plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+
+  .premium-plans-section,
+  .premium-compare-section,
+  .premium-why-section {
+    padding: 56px 24px;
+  }
+
+  .pricing-subtitle {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .premium-hero {
+    padding: 48px 16px 32px;
+  }
+
+  .premium-plans-section,
+  .premium-compare-section,
+  .premium-why-section {
+    padding: 40px 16px;
+  }
+
+  .premium-table th,
+  .premium-table td {
+    padding: 12px 14px;
+    font-size: 13.5px;
+  }
+}

@@ -38,6 +38,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- HabiTick Premium & Pricing -->
+  <url>
+    <loc>https://habitick.app/premium</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Article: 50 Habit Ideas to Build a Better Life -->
   <url>
     <loc>https://habitick.app/articles/50-habit-ideas-to-build-a-better-life</loc>
